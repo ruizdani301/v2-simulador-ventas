@@ -18,6 +18,7 @@ Este proyecto es una aplicación web desarrollada con **React**, **TypeScript** 
 - **Tailwind CSS:** Framework de utilidades para estilos rápidos y personalizables.
 - **ESLint:** Linter para mantener la calidad y consistencia del código.
 - **React Hooks:** Para la gestión del estado y lógica de negocio.
+- **UseReducer:** Para la gestión del estado y lógica de negocio.
 
 ## Estructura del proyecto
 
